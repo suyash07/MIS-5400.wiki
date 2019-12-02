@@ -1,0 +1,24 @@
+<pre><code>Objective:</code></pre>
+Learn usage of python, Flask, SQL and pandas. Using this technology we tried to do some data visualizations of data that we scraped from a NBA website.
+
+<pre><code>Web-scraping:</code></pre>
+Following like was used to do the web-scraping
+"https://www.basketball-reference.com/leagues/NBA_2020_per_game.html":https://www.basketball-reference.com/leagues/NBA_2020_per_game.html
+We scraped and stored the data into a csv file which had 21 columns and 764 rows.
+
+<pre><code>Data Persistence:</code></pre>
+We did a bulk insert using python into a Local storage Sql server.
+
+<pre><code>Data Value: </code></pre>
+We have done 'Group By', 'Sum' and 'Count' on the data for data visualization
+Created data frames and visualized  the data for first 10 values.
+
+<pre><code>Data Visualization: </code></pre>
+We have displayed the data in form of charts.
+We created 3 different types of charts 
+# Line chart - Position of player vs Field goal percentage
+# Bar chart - Points scored by each player per game
+# Pie chart - Percentage of 3 pointers scored by each player.
+
+bq. We used chart.js library for creating charts in html.
+
